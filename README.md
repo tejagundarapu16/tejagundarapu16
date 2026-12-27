@@ -86,11 +86,6 @@ I enjoy learning how frontend, backend and databases work together to build real
 
 ## 🎯 Currently Learning
 
-- Advanced Java.
-- Spring Boot and REST APIs.
-- Spring Security and JWT.
-- React and JavaScript.
-- MySQL and database design.
 - Data Structures and Algorithms.
 - Cloud computing fundamentals.
 
